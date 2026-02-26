@@ -1,4 +1,4 @@
-# 1DT106 Lecture 9: Ethics
+# 1DT106 Lecture 10: Ethics
 
 This repository holds the slides for the tenth lecture in 1DT106 Programming
 Embedded Systems at Uppsala University. 
@@ -16,7 +16,7 @@ In order to work with this presentation, a few things need to be installed:
 In order to clone this repository do the following: 
 
 ```bash 
-git clone --recursive https://github.com/uu-1dt106/lecture10_ethics.git 
+git clone --recursive https://github.com/uu-pes26/lecture10_ethics.git 
 ```
 
 ## Export slides to PDF 
